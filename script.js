@@ -1,32 +1,4 @@
-// Завдання 1
-// 1) Створення масиву студентів
-let students = ["Анна", "Петро", "Марія", "Іван", "Олена"];
 
-// 2) Пошук студента за ім’ям (функція)
-function findStudent(name) {
-    return students.includes(name)
-        ? `${name} є у списку`
-        : `${name} НЕ знайдено`;
-}
-
-// 3) Функція додавання студента з перевіркою
-function addStudent(name) {
-    if (students.includes(name)) {
-        console.log(`Студент ${name} вже існує!`);
-    } else {
-        students.push(name);
-        console.log(`Студента ${name} додано`);
-    }
-}
-
-// 4) Сортування студентів
-students.sort();
-
-// Перевірка
-addStudent("Світлана");
-addStudent("Петро"); // вже є
-console.log(findStudent("Марія"));
-console.log("Відсортований список:", students);
 
 // Завдання 2
 let grades = [85, 92, 78, 96, 88, 73, 91];
@@ -56,47 +28,7 @@ addBonus(5); // додаємо бонус
 console.log("Після бонусу:", grades);
 
 
-// Завдання 3
-let student = {
-    name: "Олексій",
-    age: 20,
-    course: "JavaScript",
-    grades: [85, 92, 78, 96],
-    isActive: true,
-
-    // 1) Метод виведення інформації
-    showInfo() {
-        console.log(`
-            Ім'я: ${this.name}
-            Вік: ${this.age}
-            Курс: ${this.course}
-            Середня оцінка: ${this.getAverage().toFixed(2)}
-            Статус: ${this.isActive ? "Активний" : "Неактивний"}
-        `);
-    },
-
-    // Обчислення середньої у методі
-    getAverage() {
-        return this.grades.reduce((s, g) => s + g, 0) / this.grades.length;
-    },
-
-    // 2) Додавання предмету
-    addSubject(subjectName) {
-        console.log(`Новий предмет додано: ${subjectName}`);
-        this.course = subjectName;
-    },
-
-    // 3) Чи відмінник?
-    isExcellent() {
-        return this.getAverage() >= 90;
-    }
-};
-
-// Тест
-student.showInfo();
-console.log("Чи відмінник?", student.isExcellent());
-student.addSubject("React");
-
+..
 
 // Завдання 4
 let studentsArr = [
